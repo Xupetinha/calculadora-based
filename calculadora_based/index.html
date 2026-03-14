@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora based</title>
+ <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <h1>Calculadora based</h1>
+    
+    <img src="https://i.pinimg.com/736x/84/c3/19/84c319d6e508e3d2113087a7e80d984f.jpg" class="logo">
+    
+<div class="calculadora">
+
+<input type="text" id="tela">
+
+<button onclick="apagar()">⌫</button>
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button>
+<button onclick="add('/')">/</button>
+
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button>
+<button onclick="add('*')">*</button>
+
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button>
+<button onclick="add('-')">-</button>
+
+<button onclick="add('0')">0</button>
+<button onclick="add('.')">.</button>
+<button onclick="calcular()">=</button>
+<button onclick="add('+')">+</button>
+
+
+</div>
+
+<script>
+function add(valor){
+    document.getElementById("tela").value += valor;
+}
+
+function calcular(){
+    let conta = document.getElementById("tela").value;
+    document.getElementById("tela").value = eval(conta);
+}
+
+function apagar(){
+    let tela = document.getElementById("tela").value;
+    document.getElementById("tela").value = tela.slice(0, -1);
+}
+</script>
+
+<script src="scrr.js"></script>
+
+</body>
+</html>
